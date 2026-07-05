@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | MITS</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style.css">
+    <!-- Icons: Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar glass-panel">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="../index.html" class="nav-logo">
+                <i data-lucide="graduation-cap" class="logo-icon"></i>
+                <div class="logo-text">
+                    <h1>MITS</h1>
+                    <span>Excellence in Education</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                
+                <!-- Dropdown: Academics -->
+                <li class="nav-item-dropdown">
+                    <a href="javascript:void(0)" class="nav-link">Academics <i data-lucide="chevron-down" class="dropdown-icon"></i></a>
+                    <ul class="dropdown-menu glass-panel">
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="faculty.html" class="nav-link">Faculty</a></li>
+                <li><a href="events.html" class="nav-link active">Events</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Open Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <div class="mobile-sidebar glass-panel" id="mobileSidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="close-sidebar-btn" aria-label="Close Menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="mobile-menu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <main id="main-content" style="padding-top: 80px;">
+        <section class="page-header bg-secondary">
+            <div class="container text-center fade-in">
+                <h1 class="section-title">Campus Events</h1>
+                <p class="section-subtitle">Discover upcoming and past events at MITS.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container text-center fade-in">
+                <div class="glass-panel" style="padding: 40px; border-radius: 12px; margin-bottom: 20px;">
+                    <h3>Tech Symposium 2026</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">Join us for an exciting 3-day tech event featuring coding challenges, hackathons, and guest lectures from industry veterans.</p>
+                    <button class="btn btn-primary">Register Now</button>
+                </div>
+                <div class="glass-panel" style="padding: 40px; border-radius: 12px;">
+                    <h3>Cultural Fest 'Aura'</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">Experience the vibrant culture of MITS through music, dance, and arts.</p>
+                    <button class="btn btn-primary">View Details</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-widget">
+                <a href="../index.html" class="footer-logo">
+                    <i data-lucide="graduation-cap"></i>
+                    <h2>MITS</h2>
+                </a>
+                <p>Empowering students to achieve their dreams through innovative education, cutting-edge research, and industry-oriented training.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Linkedin"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="placements.html">Placement Cell</a></li>
+                    <li><a href="gallery.html">Campus Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Information Technology</a></li>
+                    <li><a href="departments.html">Artificial Intelligence</a></li>
+                    <li><a href="departments.html">Electronics & Comm.</a></li>
+                    <li><a href="departments.html">MBA / MCA</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Contact Info</h3>
+                <ul class="footer-contact">
+                    <li><i data-lucide="map-pin"></i> 123 Education Blvd, Tech City, ST 12345</li>
+                    <li><i data-lucide="phone"></i> +1 (555) 123-4567</li>
+                    <li><i data-lucide="mail"></i> admissions@mits.edu</li>
+                    <li><i data-lucide="clock"></i> Mon - Sat: 8:00 AM - 5:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 MITS - Madanapalle Institute of Technology & Science. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top hidden" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="../script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
